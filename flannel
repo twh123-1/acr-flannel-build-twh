@@ -1,1 +1,1 @@
-FROM flannel-io/flannel:v0.26.4
+FROM ghcr.io/flannel-io/flannel:v0.26.4
