@@ -1,1 +1,1 @@
-FROM busybox:alpine
+FROM ghcr.io/flannel-io/busybox:alpine
